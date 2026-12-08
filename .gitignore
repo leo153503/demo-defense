@@ -1,0 +1,7 @@
+demo
+*.o
+*.out
+*.dSYM/
+.DS_Store
+.idea/
+.vscode/
